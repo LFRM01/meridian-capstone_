@@ -12,3 +12,7 @@ raw/*.zip
 
 # Aggregated/derived outputs — regenerate from raw data, don't commit by default.
 processed/
+
+# Local environment — API keys, never committed.
+.env
+.venv/
